@@ -37,7 +37,9 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
+    'blog',  # <-- добавь это
 ]
+
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',

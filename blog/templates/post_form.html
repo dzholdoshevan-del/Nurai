@@ -1,10 +1,10 @@
-{% extends 'blog/base.html' %}
+{% extends 'base.html' %}  <!-- Если у вас есть базовый шаблон, иначе удалите эту строку -->
+
 {% block content %}
-<h1>{% if object %}Edit{% else %}New{% endif %} Post</h1>
+<h2>Создать новый пост</h2>
 <form method="post">
     {% csrf_token %}
-    {{ form.as_p }}
-    <button type="submit" class="btn btn-success">Save</button>
-    <a href="{% url 'post_list' %}" class="btn btn-secondary">Cancel</a>
+    {{ form.as_p }}  <!-- Отображает все поля формы как параграфы -->
+    <button type="submit">Сохранить</button>
 </form>
 {% endblock %}
